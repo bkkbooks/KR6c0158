@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0158/X/v1
+canonical_location: https://kanripo.org/bkk/KR6c0158/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若心經說
+  identifiers:
+    krp: KR6c0158
+    cbeta: X26n0539
+    cbeta_old_id: X26n0539
+    authorityid: CA0000207
+    json_key: X0539
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0539.xml
+    old_id: X26n0539
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0158_000-X.yaml, hash: 'sha256:145aad9937ed2b83f350b2b82a97b8f534ef1676290fd61eb203895c3ca6ce51'}
+  - {seq: 1, filename: KR6c0158_001-X.yaml, hash: 'sha256:aa9de89180c76559aa72cfcab732ae0bb8a4d89bb61f5ea8279e2e18e0e42158'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0158_000-X.markers.yaml, hash: 'sha256:476b98d54ced42b02c88fd3701cc362866702fadb0711474440feebea1b248b6'}
+  - {seq: 1, role: markers, filename: assets/KR6c0158_001-X.markers.yaml, hash: 'sha256:cd23b87b2fbd6f25960faa4822236139065a4d42e104ce08fb306412a550fcec'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0158_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 877
+  label: 般若波羅蜜多心經說
+  type: juan
+  level: 1
+hash: sha256:040b0a71e644d5080fea9009e07ba7919342a7522412c2cdaf6869278894510c
